@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#1C2541">
+  <meta name="description" content="Alec Warren — personal medical expense reimbursement payment details.">
+  <title>Medical Expense Reimbursement · Alec Warren</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; --midnight:#1C2541; --cobalt:#0051BA; --champagne:#D4AF87; --porcelain:#F8F5F1; --stone:#A8998F; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:var(--midnight); color:var(--porcelain); font-family:Roboto,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+    .page { width:min(100% - 40px, 640px); margin:0 auto; padding:38px 0 64px; }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:16px; border-bottom:1px solid rgba(212,175,135,.52); padding-bottom:21px; }
+    .name { font-size:13px; letter-spacing:.19em; font-weight:500; }
+    .year { color:var(--champagne); font-size:11px; letter-spacing:.13em; }
+    .intro { padding:48px 0 34px; }
+    .eyebrow { font-size:11px; font-weight:500; letter-spacing:.19em; color:var(--champagne); text-transform:uppercase; }
+    h1 { font-family:"GFS Didot",Georgia,serif; font-size:clamp(35px, 7vw, 51px); font-weight:400; line-height:1.12; letter-spacing:-.025em; margin:16px 0; }
+    .description { font-size:15px; line-height:1.7; color:#e5e1db; margin:0; }
+    .panel { background:var(--porcelain); color:var(--midnight); padding:30px 25px 27px; border-radius:4px; }
+    .panel-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; }
+    .number { color:#706e70; letter-spacing:.12em; font-size:11px; }
+    h2 { font-family:"GFS Didot",Georgia,serif; font-size:30px; font-weight:400; margin:12px 0 14px; }
+    .hint { color:#5e6470; font-size:13px; line-height:1.6; margin:0 0 18px; }
+    .qr { display:block; margin:12px auto 16px; width:min(100%,216px); aspect-ratio:1; padding:6px; background:white; border:1px solid #dedbd6; border-radius:2px; }
+    .qr svg { width:100%; height:100%; display:block; }
+    .recipient { text-align:center; font-size:14px; font-weight:500; margin:0; }
+    .contact { text-align:center; font-size:13px; margin:7px 0 20px; overflow-wrap:anywhere; color:#626875; }
+    a.action { display:flex; justify-content:center; align-items:center; min-height:49px; background:var(--cobalt); color:white; font-size:14px; text-decoration:none; font-weight:500; border-radius:3px; padding:12px 16px; text-align:center; }
+    a.action.secondary { background:var(--midnight); }
+    a.action:focus-visible,button:focus-visible { outline:3px solid var(--champagne); outline-offset:3px; }
+    button.copy { width:100%; min-height:43px; border:1px solid #9aa0aa; border-radius:3px; background:transparent; color:var(--midnight); font:500 13px Roboto,Arial,sans-serif; margin-top:11px; cursor:pointer; }
+    .divider { border:0; height:1px; background:#d8d4cf; margin:32px 0; }
+    .footer { border-top:1px solid rgba(212,175,135,.5); margin-top:38px; padding-top:24px; }
+    .note { color:#e5e1db; font:italic 19px/1.6 "GFS Didot",Georgia,serif; margin:0; }
+    .signature { color:var(--champagne); font-size:12px; margin-top:16px; }
+    .fine { font-size:12px; line-height:1.55; color:#737782; margin:18px 0 0; }
+    @media(max-width:400px) { .page{width:min(100% - 28px,640px);padding-top:24px}.intro{padding-top:34px}.panel{padding:25px 19px} }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="top"><span class="name">ALEC WARREN</span><span class="year">DECEMBER 2026</span></header>
+    <section class="intro" aria-labelledby="page-title">
+      <span class="eyebrow">Personal reimbursement</span>
+      <h1 id="page-title">Medical Expense<br>Reimbursement</h1>
+      <p class="description">Repayment for medical expenses previously covered on your behalf.</p>
+    </section>
+    <section class="panel" aria-label="Payment methods">
+      <div class="panel-heading"><span class="eyebrow" style="color:var(--cobalt)">Preferred method</span><span class="number">01 / 02</span></div>
+      <h2>Zelle</h2>
+      <p class="hint">Scan with your banking app, or use the payment link below. Confirm the recipient before sending.</p>
+      <div class="qr" id="zelle-qr" role="img" aria-label="QR code for Alec Warren's Zelle payment address"></div>
+      <p class="recipient">Alec Warren</p>
+      <p class="contact" id="zelle-email">alec@alecbwarren.com</p>
+      <a class="action" href="https://enroll.zellepay.com/qr-codes?data=eyJ0b2tlbiI6ImFsZWNAYWxlY2J3YXJyZW4uY29tIiwibmFtZSI6IkFMRUMifQ==" rel="noopener noreferrer" target="_blank">Open Zelle payment link ↗</a>
+      <button class="copy" id="copy-email" type="button">Copy Zelle email</button>
+      <hr class="divider">
+      <div class="panel-heading"><span class="eyebrow" style="color:var(--cobalt)">Alternative method</span><span class="number">02 / 02</span></div>
+      <h2>Jim</h2>
+      <p class="hint">Use Jim to send a payment online. Review any applicable fees before confirming.</p>
+      <div class="qr" id="jim-qr" role="img" aria-label="QR code for Alec Benjamin Warren's Jim payment page"></div>
+      <a class="action secondary" href="https://pay.jim.com/jim_neuronaut" rel="noopener noreferrer" target="_blank">Continue to Jim ↗</a>
+      <p class="fine">Payments are processed by Zelle or Jim, not by this website. No banking information is collected here.</p>
+    </section>
+    <footer class="footer">
+      <p class="note">This can count as an early Christmas present, too.</p>
+      <p class="signature">With appreciation, Alec</p>
+    </footer>
+  </main>
+  <script>
+  // QR matrices encode the payment URLs. Each has a quiet zone and no external QR service.
+  const qrData = {"zelle":["0000000000000","0000000000000","0000000000000","0000000000000","01fc3a24307f0","0104eb86e5410","017469971c5d0","01744e2dc75d0","0174bc8f705d0","0105d9fca6410","01fd5555557f0","00004a9c2d000","012d3f2990a00","00cadf89990d0","0035c9e1ceae0","01b38c39b4440","016481aaefc80","00b34a97558f0","01bfc28e8d5f0","013b07dbaf530","004e612eb1220","0178eedd766b0","006f0d00515d0","01925ffa6b290","012f0c41eac60","00995fdb15c30","00ef1bf41b7e0","011ab56ce2d70","0064c78b99e40","00e29239c6480","00ac1ede41210","01711eebdd030","01aec43929800","00b2a28570cd0","01475445c90d0","0071ccc91ea90","0117b17291fc0","0001297757170","01fcad344f560","0105a65ea1150","0174656831f60","0175e9bd8fd60","0174e8c6961b0","01047d0bbb620","01fdf3fd09fa0","0000000000000","0000000000000","0000000000000","0000000000000"],"jim":["0000000000","0000000000","0000000000","0000000000","01fd4e47f0","0105fe2410","0175ac25d0","01747635d0","01758a25d0","01040c0410","01fd5557f0","0000d41000","013fef8970","00ca84e360","00f6840e40","001a36f090","00d5ad1610","01b36055f0","016e573b50","0041fc0c50","003f333080","016042b160","01ddeea190","01cbd909c0","01b4fa9fe0","00010a1180","01fd7b7580","010589f130","01755b3fb0","0175efc010","0174b3ab70","0104c209d0","01fdb43f80","0000000000","0000000000","0000000000","0000000000"]};
+  function renderQr(id, hexRows) {
+    const side = hexRows.length;
+    const rectangles = [];
+    hexRows.forEach((h,y) => {
+      const bits = BigInt('0x'+h).toString(2).padStart(side,'0').slice(-side);
+      for (let x=0;x<side;x++) if(bits[x]==='1') rectangles.push('<rect x="'+x+'" y="'+y+'" width="1" height="1"/>');
+    });
+    document.getElementById(id).innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+side+' '+side+'" shape-rendering="crispEdges" aria-hidden="true"><rect width="'+side+'" height="'+side+'" fill="white"/><g fill="black">'+rectangles.join('')+'</g></svg>';
+  }
+  renderQr('zelle-qr',qrData.zelle);
+  renderQr('jim-qr',qrData.jim);
+  document.getElementById('copy-email').addEventListener('click',async function(){
+    const value='alec@alecbwarren.com';
+    try {
+      await navigator.clipboard.writeText(value);
+      this.textContent='Copied';
+    } catch(_) {
+      this.textContent='Select and copy the email above';
+    }
+  });
+  </script>
+</body>
+</html>
